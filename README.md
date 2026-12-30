@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://makerhook.com"><img src="images/banner.png" alt="Market Research API by Makerhook" width="100%"></a>
+  <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=market-research-api"><img src="images/banner.png" alt="Market Research API by Makerhook" width="100%"></a>
 </p>
 
 # Market Research API
 
-[![No API key](https://img.shields.io/badge/Makerhook-No%20API%20key%20needed-111827)](https://makerhook.com) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://makerhook.com/en/api-mcp/reference) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![No API key](https://img.shields.io/badge/Makerhook-No%20API%20key%20needed-111827)](https://makerhook.com?utm_source=github&utm_medium=referral&utm_campaign=market-research-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-research-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Makerhook Market Research API** searches a catalogue of market research reports and returns the public page of each: summary, opening of the key takeaways, table of contents, pages, languages and price.
 
@@ -34,7 +34,7 @@ Use it to find a market study by keyword, to enrich an internal research portal 
 
 1. **No account needed**: every route of this repository is public.
 2. **Call `https://api.makerhook.com`** directly, without any key.
-3. **Use the result** in your app, or give the same data to your AI assistant with the [MCP server](https://makerhook.com/en/api-mcp).
+3. **Use the result** in your app, or give the same data to your AI assistant with the [MCP server](https://makerhook.com/en/api-mcp?utm_source=github&utm_medium=referral&utm_campaign=market-research-api).
 
 ```bash
 pip install requests        # Python
@@ -45,7 +45,7 @@ pip install requests        # Python
 
 Search published and forthcoming reports. All filters are optional and combined; several values of one filter mean any of them.
 
-`GET https://api.makerhook.com/v1/reports` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/reports` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-research-api)
 
 ### Request parameters
 
@@ -233,7 +233,7 @@ Real API response of 28 December 2026, abridged.
 
 Public page of one report: summary, opening of the key takeaways, table of contents, formats. The full text is only available to buyers.
 
-`GET https://api.makerhook.com/v1/reports/{slug}` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference)
+`GET https://api.makerhook.com/v1/reports/{slug}` · **Free** · [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-research-api)
 
 ### Request parameters
 
@@ -482,7 +482,7 @@ No. The public catalogue (reports, sectors, report types and companies) is open 
 
 ### How much does it cost?
 
-Reading the public catalogue is free. The API doesn't use credits. Reports are bought on the site, at the price shown on each report page, excluding VAT. See [Makerhook pricing](https://makerhook.com/en/offers).
+Reading the public catalogue is free. The API doesn't use credits. Reports are bought on the site, at the price shown on each report page, excluding VAT. See [Makerhook pricing](https://makerhook.com/en/offers?utm_source=github&utm_medium=referral&utm_campaign=market-research-api).
 
 ### Do I get the full text?
 
@@ -511,19 +511,19 @@ Any language that can make an HTTP request. This README shows Python and TypeScr
 
 ## Support
 
-- 📚 Read the [API reference](https://makerhook.com/en/api-mcp/reference).
+- 📚 Read the [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-research-api).
 - ✉️ Write to [contact@makerhook.com](mailto:contact@makerhook.com).
-- 🔑 [Get an API key](https://makerhook.com/en/account) for the routes under your account.
+- 🔑 [Get an API key](https://makerhook.com/en/account?utm_source=github&utm_medium=referral&utm_campaign=market-research-api) for the routes under your account.
 
 ---
 
 <p align="center">
-  <a href="https://makerhook.com">
+  <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=market-research-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Makerhook" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://makerhook.com">Makerhook</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://makerhook.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=market-research-api">Makerhook</a>. Examples are released under the MIT license.</sub>
 </p>

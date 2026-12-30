@@ -19,4 +19,4 @@ No API key needed.
 | Node.js | [`nodejs/search_reports.mjs`](nodejs/search_reports.mjs) |
 | Node.js | [`nodejs/get_report.mjs`](nodejs/get_report.mjs) |
 
-Questions? Read the [API reference](https://makerhook.com/en/api-mcp/reference).
+Questions? Read the [API reference](https://makerhook.com/en/api-mcp/reference?utm_source=github&utm_medium=referral&utm_campaign=market-research-api).
